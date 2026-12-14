@@ -52,3 +52,9 @@ Si vous utilisez le corpus dans vos recherches, vous pouvez citer :
   year = {2025},
 }
 ```
+
+
+
+## Licence
+MIT © 2026 Motasem Alrahabi
+
